@@ -1,2 +1,4 @@
 .env
 *.pem
+providers.toml
+api.toml
